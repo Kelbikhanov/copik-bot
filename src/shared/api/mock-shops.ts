@@ -1,0 +1,46 @@
+import type { Shop } from '@shared/types';
+
+export const MOCK_SHOPS: Shop[] = [
+  {
+    id: 'kopik',
+    slug: 'kopik',
+    name: 'Копик',
+    tagline: 'Фото · Ксерокс · Печать',
+    logo: '🖨',
+    address: 'Парголово, ул. Михаила Дудина, 23к1',
+    workingHours: 'Ежедневно 9:00–20:00',
+    theme: {
+      bg: '#111111',
+      surface: '#1c1c1e',
+      surface2: '#252527',
+      ink: '#ffffff',
+      text: '#d1cdc6',
+      ash: '#8a857d',
+      accent: '#FFD60A',
+      accent2: '#E6C009',
+      accentSoft: 'rgba(255,214,10,0.12)',
+      mode: 'dark',
+    },
+  },
+  {
+    id: 'knizhnaya',
+    slug: 'knizhnaya',
+    name: 'Книжная лавка',
+    tagline: 'Любимые книги · доставка по СПб',
+    logo: '📚',
+    address: 'Санкт-Петербург',
+    workingHours: 'Ежедневно 10:00–21:00',
+    theme: {
+      bg: '#f2ede6',
+      surface: '#ffffff',
+      surface2: '#f7f3eb',
+      ink: '#1B2212',
+      text: '#50433D',
+      ash: '#7D7060',
+      accent: '#2a5c45',
+      accent2: '#3d7a5e',
+      accentSoft: 'rgba(42,92,69,0.12)',
+      mode: 'light',
+    },
+  },
+];

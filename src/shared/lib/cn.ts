@@ -1,0 +1,4 @@
+/** Tiny classnames joiner. Filters out falsy values. */
+export function cn(...classes: (string | false | null | undefined)[]): string {
+  return classes.filter(Boolean).join(' ');
+}
